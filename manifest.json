@@ -1,0 +1,25 @@
+{
+  "name": "The Vital Root",
+  "short_name": "Vital Root",
+  "description": "The Vital Root is a wellness app for personalized juice, tea, and herbal recipes powered by AI.",
+  "id": "/",
+  "start_url": "https://app.thevitalroot.com/",
+  "scope": "https://app.thevitalroot.com/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "background_color": "#ffffff",
+  "theme_color": "#1f7a4d",
+  "icons": [
+    {
+      "src": "https://app.thevitalroot.com/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://app.thevitalroot.com/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
